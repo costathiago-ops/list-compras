@@ -1,0 +1,33 @@
+{
+  "name": "lista-de-compras",
+  "version": "1.0.0",
+  "description": "Lista de Compras em Electron",
+  "author": "Thiago",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --publish never"
+  },
+  "build": {
+    "appId": "br.edu.ifma.listacompras",
+    "productName": "Lista de Compras",
+    "publish": [],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lista de Compras",
+      "compression": "normal"
+    }
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "^26.0.12"
+  }
+}
